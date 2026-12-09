@@ -39,6 +39,7 @@ export const defaultState = (): AppState => ({
   last: null,
   weekly: {},
   tp5Choice: { comps: [], pourquoi: '' },
+  audio: { progress: {}, rate: 1, autoplay: true, history: [] },
 })
 
 /** Fusionne un état importé ou ancien avec les valeurs par défaut (tolérant aux champs manquants). */
@@ -58,6 +59,12 @@ export function hydrate(raw: unknown): AppState {
     activity: Array.isArray(r.activity) ? r.activity : [],
     exams: Array.isArray(r.exams) ? r.exams : [],
     star: Array.isArray(r.star) ? r.star : [],
+    audio: {
+      progress: r.audio?.progress && typeof r.audio.progress === 'object' ? r.audio.progress : {},
+      rate: typeof r.audio?.rate === 'number' && r.audio.rate >= 0.5 && r.audio.rate <= 2 ? r.audio.rate : 1,
+      autoplay: r.audio?.autoplay !== false,
+      history: Array.isArray(r.audio?.history) ? r.audio.history.slice(0, 200) : [],
+    },
     tp5Choice: { comps: Array.isArray(r.tp5Choice?.comps) ? r.tp5Choice.comps.slice(0, 2) : [], pourquoi: typeof r.tp5Choice?.pourquoi === 'string' ? r.tp5Choice.pourquoi : '' },
   }
 }

@@ -15,6 +15,8 @@ import { Badge } from '@/components/ui/badge'
 import { Textarea } from '@/components/ui/input'
 import { Blocks, Bullets, EmptyState, FavoriteButton, KindBadge, MasteryPicker, NoteEditor, PageHeader, Section, TpBadge } from '@/components/shared/bits'
 import { QuizRunner } from '@/components/shared/QuizRunner'
+import { ListenCard } from '@/pages/Audio'
+import { courseOfDomain, episodesOfComp } from '@/data/audio'
 
 const TOC = [
   ['definition', 'Définition'],
@@ -86,6 +88,8 @@ function LessonInner({ comp }: { comp: CompId }) {
           </>
         }
       />
+
+      <ListenCard title="À écouter sur cette compétence" episodes={[...episodesOfComp(comp), courseOfDomain(c.domaine)].filter((e): e is NonNullable<typeof e> => !!e)} />
 
       {!lesson ? (
         <EmptyState icon={FileText} title="Leçon en cours de rédaction">

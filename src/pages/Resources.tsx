@@ -4,6 +4,7 @@ import { ExternalLink, FolderOpen, NotebookPen, Pencil, Plus, Star, Trash2 } fro
 import type { FreeNote } from '@/types'
 import { A_VERIFIER, COMP_BY_ID, EXAM_FORMAT, OPTIONAL_COMPETENCES, SOURCES, isCompId } from '@/data/referentiel'
 import { CASES, FICHES, QUESTIONS, ROLEPLAYS } from '@/data'
+import { EPISODE_BY_ID } from '@/data/audio'
 import { actions, useStore } from '@/services/store'
 import { fmtDateTime } from '@/lib/utils'
 import { useDocumentTitle } from '@/hooks/useApp'
@@ -34,6 +35,10 @@ export function resolveKey(key: string): { type: string; title: string; path: st
   if (type === 'role') {
     const r = ROLEPLAYS.find((x) => x.id === id)
     return r ? { type: 'Jeu de rôle', title: r.titre, path: `/entrainement/jeux-de-role/${id}` } : null
+  }
+  if (type === 'audio') {
+    const e = EPISODE_BY_ID[id]
+    return e ? { type: 'Épisode audio', title: e.titre, path: `/audio/episode/${id}` } : null
   }
   return null
 }

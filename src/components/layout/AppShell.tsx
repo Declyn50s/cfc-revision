@@ -9,8 +9,11 @@ import { useStudyClock, useTheme } from '@/hooks/useApp'
 import { cn } from '@/lib/utils'
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog'
 import { TpBadge } from '@/components/shared/bits'
+import { PlayerBar } from '@/components/audio/PlayerBar'
+import { EPISODE_BY_ID } from '@/data/audio'
 
 function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
+  const { pathname } = useLocation()
   return (
     <nav aria-label="Navigation principale" className="flex h-full flex-col overflow-y-auto px-3 pb-6">
       <Link to="/" onClick={onNavigate} className="flex items-center gap-2.5 px-2 py-4">
@@ -30,12 +33,12 @@ function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
               <li key={it.to}>
                 <NavLink
                   to={it.to}
-                  end={it.to === '/'}
+                  end={it.to === '/' || it.end}
                   onClick={onNavigate}
                   className={({ isActive }) =>
                     cn(
                       'flex items-center gap-2.5 rounded-md px-2 py-1.5 text-sm',
-                      isActive ? 'bg-accent font-medium text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
+                      isActive || it.also?.some((a) => pathname.startsWith(a)) ? 'bg-accent font-medium text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
                     )
                   }
                 >
@@ -64,12 +67,13 @@ function Breadcrumb() {
   if (!parts.length) crumbs.push({ label: 'Tableau de bord' })
   else {
     const flat = NAV.flatMap((g) => g.items.map((i) => ({ ...i, section: g.section })))
-    const match = flat.filter((i) => i.to !== '/' && pathname.startsWith(i.to)).sort((a, b) => b.to.length - a.to.length)[0]
+    const match = flat.filter((i) => i.to !== '/' && (pathname.startsWith(i.to) || i.also?.some((a) => pathname.startsWith(a)))).sort((a, b) => b.to.length - a.to.length)[0]
     if (match) {
       crumbs.push({ label: match.section })
       crumbs.push({ label: match.label, to: match.to })
     }
     if (parts[0] === 'apprendre' && parts[2] && isCompId(parts[2])) crumbs.push({ label: `${parts[2]} — ${COMP_BY_ID[parts[2]].court}` })
+    else if (parts[0] === 'audio' && parts[1] === 'episode' && parts[2] && EPISODE_BY_ID[parts[2]]) crumbs.push({ label: EPISODE_BY_ID[parts[2]].titre })
     else if (match && pathname !== match.to && parts.length > 2) crumbs.push({ label: 'Détail' })
   }
   return (
@@ -264,6 +268,7 @@ export function AppShell() {
           <Outlet />
         </main>
       </div>
+      <PlayerBar />
       <CommandPalette open={searchOpen} onOpenChange={setSearchOpen} />
     </div>
   )

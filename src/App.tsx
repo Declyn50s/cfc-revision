@@ -15,6 +15,7 @@ import Glossary from '@/pages/Glossary'
 import { Documents, Favorites, Notes } from '@/pages/Resources'
 import { Historique, PointsFaibles, Progression } from '@/pages/Results'
 import Parametres from '@/pages/Parametres'
+import { AudioEpisodePage, AudioLibrary, AudioListening } from '@/pages/Audio'
 
 export default function App() {
   return (
@@ -24,6 +25,9 @@ export default function App() {
         <Route path="programme" element={<Programme />} />
         <Route path="apprendre/:tp" element={<TpHome />} />
         <Route path="apprendre/:tp/:comp" element={<LessonPage />} />
+        <Route path="audio" element={<AudioLibrary />} />
+        <Route path="audio/mes-ecoutes" element={<AudioListening />} />
+        <Route path="audio/episode/:id" element={<AudioEpisodePage />} />
         <Route path="entrainement/questions" element={<Questions />} />
         <Route path="entrainement/cas" element={<CaseList />} />
         <Route path="entrainement/cas/:id" element={<CaseDetail />} />

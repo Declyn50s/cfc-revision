@@ -7,6 +7,9 @@ import path from 'node:path'
 export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [react(), ...(mode === 'single' ? [viteSingleFile()] : [])],
+  // Le fichier autonome n'embarque pas les MP3 : il les lit sur la version en ligne (variable AUDIO_BASE pour un autre hébergement).
+  publicDir: mode === 'single' ? false : 'public',
+  define: { __AUDIO_BASE__: JSON.stringify(mode === 'single' ? (process.env.AUDIO_BASE ?? 'https://declyn50s.github.io/cfc-revision/') : '') },
   resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
   build: {
     outDir: mode === 'single' ? 'dist-single' : 'dist',

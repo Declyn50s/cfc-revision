@@ -178,7 +178,7 @@ export function Progression() {
   )
 }
 
-const TYPE_LABEL: Record<ActivityLog['type'], string> = { lecon: 'Leçon', quiz: 'Quiz', question: 'Question orale', cas: 'Cas pratique', role: 'Jeu de rôle', flashcards: 'Flashcards', examen: 'Examen blanc' }
+const TYPE_LABEL: Record<ActivityLog['type'], string> = { lecon: 'Leçon', quiz: 'Quiz', question: 'Question orale', cas: 'Cas pratique', role: 'Jeu de rôle', flashcards: 'Flashcards', examen: 'Examen blanc', audio: 'Écoute audio' }
 
 export function Historique() {
   useDocumentTitle('Historique')

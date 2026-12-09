@@ -79,3 +79,61 @@
   .print-card { border: 1px solid #bbb !important; box-shadow: none !important; break-inside: avoid; }
   a { color: inherit !important; text-decoration: none !important; }
 }
+
+/* ───────────── Formation audio ───────────── */
+/* Réserve la place du lecteur persistant pour qu'il ne masque jamais la fin d'une page. */
+.has-player main#contenu {
+  padding-bottom: 9.5rem;
+}
+@media (min-width: 1024px) {
+  .has-player main#contenu {
+    padding-bottom: 7rem;
+  }
+}
+.audio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: none;
+}
+.audio-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(to right, hsl(var(--primary)) var(--p, 0%), hsl(var(--muted-foreground) / 0.4) var(--p, 0%));
+}
+.audio-range::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: hsl(var(--muted-foreground) / 0.4);
+}
+.audio-range::-moz-range-progress {
+  height: 4px;
+  border-radius: 999px;
+  background: hsl(var(--primary));
+}
+.audio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 999px;
+  background: hsl(var(--primary));
+  border: 2px solid hsl(var(--card));
+  box-shadow: 0 0 0 1px hsl(var(--primary));
+}
+.audio-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: hsl(var(--primary));
+  border: 2px solid hsl(var(--card));
+  box-shadow: 0 0 0 1px hsl(var(--primary));
+}
+.audio-range:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+  border-radius: 999px;
+}

@@ -271,7 +271,7 @@ export interface FreeNote {
 export interface ActivityLog {
   id: string
   date: string // ISO datetime
-  type: 'lecon' | 'quiz' | 'question' | 'cas' | 'role' | 'flashcards' | 'examen'
+  type: 'lecon' | 'quiz' | 'question' | 'cas' | 'role' | 'flashcards' | 'examen' | 'audio'
   ref: string
   label: string
   comps: CompId[]
@@ -309,6 +309,55 @@ export interface AppState {
   weekly: Record<string, string> // lundi ISO → bilan rédigé
   /** TP5 : les deux compétences choisies pour l'entretien de réflexion et la justification de ce choix. */
   tp5Choice: { comps: CompId[]; pourquoi: string }
+  /** Formation audio : progression par épisode, réglages du lecteur et historique d'écoute. */
+  audio: AudioState
   /** Horodatage de la dernière modification (sert à départager copie locale et copie synchronisée). */
   updatedAt?: string
+}
+
+// ───────────── Formation audio ─────────────
+export type AudioType = 'cours' | 'competence' | 'tp' | 'simulation' | 'methode'
+
+/** Un épisode tel que décrit par `src/data/audio/manifest.json` (écrit par `scripts/audio/generate.py`). */
+export interface AudioEpisode {
+  id: string
+  type: AudioType
+  titre: string
+  resume: string
+  ordre: number
+  dco?: DomainId
+  comp?: CompId
+  tp?: TpId
+  /** Chemin relatif du MP3, par exemple « audio/tp-1.mp3 ». */
+  fichier: string
+  /** Durée en secondes. */
+  duree: number
+  /** Taille du fichier en octets. */
+  taille: number
+  mots: number
+  chapitres: { t: number; titre: string }[]
+  hash: string
+}
+
+/** Un bloc de transcription synchronisée : `t` est l'instant de début en secondes. */
+export interface AudioCue {
+  t: number
+  text: string
+  k?: 'head' | 'pause'
+}
+
+export interface AudioProgress {
+  /** Position de reprise en secondes. */
+  pos: number
+  /** Écouté jusqu'au bout au moins une fois. */
+  done: boolean
+  /** Dernière écoute (ISO). */
+  at: string
+}
+
+export interface AudioState {
+  progress: Record<string, AudioProgress>
+  rate: number
+  autoplay: boolean
+  history: { id: string; at: string }[]
 }

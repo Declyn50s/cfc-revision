@@ -1,9 +1,10 @@
 import { CASES, FICHES, GLOSSARY, LESSONS, QUESTIONS, ROLEPLAYS } from '@/data'
 import { COMPETENCES, COMP_BY_ID, TPS } from '@/data/referentiel'
 import type { TpId } from '@/types'
+import { AUDIO_TYPE_LABEL, EPISODES, fmtLength } from '@/data/audio'
 import { norm } from '@/lib/utils'
 
-export type SearchKind = 'Tâche partielle' | 'Compétence' | 'Cours' | 'Fiche' | 'Méthode' | 'Question' | 'Cas pratique' | 'Jeu de rôle' | 'Glossaire'
+export type SearchKind = 'Tâche partielle' | 'Compétence' | 'Cours' | 'Fiche' | 'Méthode' | 'Question' | 'Cas pratique' | 'Jeu de rôle' | 'Glossaire' | 'Épisode audio'
 
 export interface SearchDoc {
   kind: SearchKind
@@ -48,10 +49,12 @@ function build(): SearchDoc[] {
   for (const r of ROLEPLAYS)
     add({ kind: 'Jeu de rôle', title: r.titre, subtitle: r.role, path: `/entrainement/jeux-de-role/${r.id}`, tp: r.tp }, r.comps.join(' '), r.contexte)
   for (const g of GLOSSARY) add({ kind: 'Glossaire', title: g.terme, subtitle: g.definition, path: `/ressources/glossaire?t=${encodeURIComponent(g.terme)}` }, g.comps.join(' '), g.definition)
+  for (const e of EPISODES)
+    add({ kind: 'Épisode audio', title: e.titre, subtitle: `${AUDIO_TYPE_LABEL[e.type]} · ${fmtLength(e.duree)} · ${e.resume}`, path: `/audio/episode/${e.id}`, tp: e.tp }, `audio podcast écouter ${e.comp ?? ''} ${e.tp ?? ''} ${e.chapitres.map((c) => c.titre).join(' ')}`, e.resume)
   return docs
 }
 
-const KIND_ORDER: SearchKind[] = ['Cours', 'Compétence', 'Fiche', 'Méthode', 'Tâche partielle', 'Cas pratique', 'Jeu de rôle', 'Question', 'Glossaire']
+const KIND_ORDER: SearchKind[] = ['Cours', 'Compétence', 'Fiche', 'Méthode', 'Tâche partielle', 'Cas pratique', 'Jeu de rôle', 'Question', 'Épisode audio', 'Glossaire']
 
 export function search(query: string, limitPerKind = 5): { kind: SearchKind; items: SearchDoc[] }[] {
   const terms = norm(query).split(/\s+/).filter((t) => t.length > 1 || /\d/.test(t))

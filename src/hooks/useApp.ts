@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { actions, useStore } from '@/services/store'
+import { isAudioPlaying } from '@/services/audioPlayer'
 
 /** Applique le thème clair/sombre choisi (ou celui du système). */
 export function useTheme() {
@@ -30,7 +31,8 @@ export function useStudyClock() {
     const events = ['pointerdown', 'keydown', 'scroll', 'pointermove'] as const
     events.forEach((e) => window.addEventListener(e, touch, { passive: true }))
     const id = window.setInterval(() => {
-      if (document.visibilityState === 'visible' && Date.now() - lastInput < 120000) actions.addMinutes(0.5)
+      // Pendant une écoute, c'est le lecteur audio qui compte le temps : pas de double comptage.
+      if (document.visibilityState === 'visible' && Date.now() - lastInput < 120000 && !isAudioPlaying()) actions.addMinutes(0.5)
     }, 30000)
     return () => {
       window.clearInterval(id)

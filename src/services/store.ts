@@ -135,11 +135,24 @@ export const actions = {
 
   setTp5Choice: (patch: Partial<AppState['tp5Choice']>) => set((s) => ({ tp5Choice: { ...s.tp5Choice, ...patch } })),
 
+  /** Formation audio : enregistre la position de reprise d'un épisode (et son achèvement). */
+  setAudioProgress: (id: string, pos: number, done?: boolean) =>
+    set((s) => {
+      const prev = s.audio.progress[id]
+      return { audio: { ...s.audio, progress: { ...s.audio.progress, [id]: { pos: Math.max(0, Math.round(pos)), done: done ?? prev?.done ?? false, at: new Date().toISOString() } } } }
+    }),
+  setAudioDone: (id: string, done: boolean) =>
+    set((s) => ({ audio: { ...s.audio, progress: { ...s.audio.progress, [id]: { pos: done ? (s.audio.progress[id]?.pos ?? 0) : 0, done, at: new Date().toISOString() } } } })),
+  pushAudioHistory: (id: string) =>
+    set((s) => ({ audio: { ...s.audio, history: [{ id, at: new Date().toISOString() }, ...s.audio.history.filter((h, i) => !(i === 0 && h.id === id))].slice(0, 200) } })),
+  clearAudioHistory: () => set((s) => ({ audio: { ...s.audio, history: [] } })),
+  setAudioPrefs: (patch: Partial<Pick<AppState['audio'], 'rate' | 'autoplay'>>) => set((s) => ({ audio: { ...s.audio, ...patch } })),
+
   setWeekly: (monday: string, text: string) => set((s) => ({ weekly: { ...s.weekly, [monday]: text } })),
 
   /** Efface les résultats (historique, répétition espacée, examens) mais conserve notes, favoris, exemples STAR et réglages. */
   resetResults: () =>
-    set(() => ({ lessons: {}, selfMastery: {}, ficheStatus: {}, cards: {}, activity: [], exams: [], minutes: {}, weekly: {}, last: null })),
+    set((s) => ({ lessons: {}, selfMastery: {}, ficheStatus: {}, cards: {}, activity: [], exams: [], minutes: {}, weekly: {}, last: null, audio: { ...s.audio, progress: {}, history: [] } })),
 
   resetAll: () => {
     storage.clear()

@@ -15,6 +15,8 @@ import { Badge } from '@/components/ui/badge'
 import { ConfirmDialog, Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog'
 import { Input, Label, Textarea } from '@/components/ui/input'
 import { Bullets, Chip, EmptyState, KindBadge, PageHeader, STATUS_LABEL, Section, TpBadge } from '@/components/shared/bits'
+import { ListenCard } from '@/pages/Audio'
+import { courseOfDomain, episodesOfTp } from '@/data/audio'
 
 export default function TpHome() {
   const { tp } = useParams()
@@ -48,6 +50,8 @@ function TpHomeInner({ tp }: { tp: TpId }) {
         title={t.titre}
         description={t.methodeDetail}
       />
+
+      <ListenCard title={`À écouter pour le ${tp.toUpperCase()}`} episodes={[...episodesOfTp(tp), ...(tp === 'tp5' ? [] : t.domaines.map((d) => courseOfDomain(d)))].filter((e): e is NonNullable<typeof e> => !!e)} />
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
         <Card className="lg:col-span-2">

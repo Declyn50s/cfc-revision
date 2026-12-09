@@ -1,5 +1,5 @@
 import {
-  BarChart3, BookMarked, BookOpen, CalendarRange, ClipboardCheck, FileText, FolderOpen, GraduationCap, History, LayoutDashboard,
+  BarChart3, BookMarked, BookOpen, CalendarRange, ClipboardCheck, FileText, FolderOpen, GraduationCap, Headphones, History, LayoutDashboard,
   Layers, ListChecks, MessageCircleQuestion, MessagesSquare, NotebookPen, Settings, Star, Target, Timer, Wrench,
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
@@ -10,6 +10,10 @@ export interface NavItem {
   label: string
   icon: LucideIcon
   tp?: TpId
+  /** Correspondance exacte du chemin (sinon, par préfixe). */
+  end?: boolean
+  /** Autres préfixes pour lesquels l'entrée reste mise en évidence. */
+  also?: string[]
 }
 export const NAV: { section: string; items: NavItem[] }[] = [
   {
@@ -27,6 +31,13 @@ export const NAV: { section: string; items: NavItem[] }[] = [
       { to: '/apprendre/tp3', label: 'TP3 — Domaine D', icon: BookOpen, tp: 'tp3' },
       { to: '/apprendre/tp4', label: 'TP4 — Domaine E', icon: BookOpen, tp: 'tp4' },
       { to: '/apprendre/tp5', label: 'TP5 — Discussion de réflexion', icon: BookOpen, tp: 'tp5' },
+    ],
+  },
+  {
+    section: 'Formation audio',
+    items: [
+      { to: '/audio', label: 'Bibliothèque audio', icon: Headphones, end: true, also: ['/audio/episode'] },
+      { to: '/audio/mes-ecoutes', label: 'Mes écoutes', icon: History },
     ],
   },
   {
