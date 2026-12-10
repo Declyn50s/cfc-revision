@@ -70,7 +70,7 @@ scripts/audio/generate.py   Génération des MP3 (synthèse vocale locale)
 
 ## Formation audio
 
-La rubrique **Formation audio** permet de réviser en écoutant (transports, marche, maison). Elle contient @N@ épisodes, soit @DUR@ d’écoute (@MO@ Mo de MP3) :
+La rubrique **Formation audio** permet de réviser en écoutant (transports, marche, maison). Elle contient 43 épisodes, soit 4 h 09 d’écoute (71 Mo de MP3) :
 
 | Série | Épisodes | Contenu |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ Un épisode = un fichier `audio-src/NNN-nom.md` : en-tête (`id`, `type`, `titre
 | Questions de quiz | — | 69 |
 | Examens blancs complets | 5 | 5 |
 | Glossaire | — | 88 termes |
-| Épisodes audio (MP3) | 5 cours, 23 compétences, 5 TP, simulations, méthodes | @N@ (5 + 23 + 5 + 5 + 5), @DUR@ |
+| Épisodes audio (MP3) | 5 cours, 23 compétences, 5 TP, simulations, méthodes | 43 (5 + 23 + 5 + 5 + 5), 4 h 09 |
 
 ## Sources et limites
 

@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { EPISODES, EPISODE_BY_ID, audioUrl } from '@/data/audio'
-import { actions, getState } from './store'
+import { actions, flush, getState } from './store'
 import { capability, embedded } from './platform'
 import type { AudioEpisode } from '@/types'
 
@@ -144,9 +144,14 @@ function ensure(): HTMLAudioElement {
     if (!snap.id) return
     emit({ playing: false, loading: false, error: embedded ? 'Audio indisponible dans cet affichage : ouvre la version en ligne de l’application.' : 'Le fichier audio n’a pas pu être chargé. Vérifie ta connexion, puis réessaie.' })
   })
-  window.addEventListener('pagehide', () => commitProgress())
+  // À la fermeture ou au passage en arrière-plan : position consolidée et écrite tout de suite.
+  const persistNow = () => {
+    commitProgress()
+    flush()
+  }
+  window.addEventListener('pagehide', persistNow)
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') commitProgress()
+    if (document.visibilityState === 'hidden') persistNow()
   })
   bindMediaSession()
   return el

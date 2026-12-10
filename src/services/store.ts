@@ -35,6 +35,12 @@ if (typeof window !== 'undefined') {
   })
 }
 
+/** Écrit immédiatement l'état sur le disque (avant une fermeture de page, par exemple). */
+export const flush = () => {
+  window.clearTimeout(saveTimer)
+  storage.save(state)
+}
+
 const subscribe = (l: () => void) => {
   listeners.add(l)
   return () => listeners.delete(l)

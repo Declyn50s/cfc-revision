@@ -1,0 +1,2013 @@
+[
+ {
+  "id": "cours-a",
+  "type": "cours",
+  "titre": "Cours A — Travailler dans une organisation qui bouge",
+  "resume": "Le fil conducteur du domaine A : se connaître, s’entourer, clarifier un mandat, agir de façon responsable et tenir compte du contexte.",
+  "ordre": 101,
+  "dco": "a",
+  "tp": "tp1",
+  "fichier": "audio/cours-a.mp3",
+  "duree": 407,
+  "taille": 2035969,
+  "mots": 1114,
+  "chapitres": [
+   {
+    "t": 38.48,
+    "titre": "Pourquoi ce domaine compte à l’examen"
+   },
+   {
+    "t": 65.71,
+    "titre": "Premier chapitre : se connaître"
+   },
+   {
+    "t": 125.36,
+    "titre": "Deuxième chapitre : s’entourer"
+   },
+   {
+    "t": 173.1,
+    "titre": "Troisième chapitre : clarifier le mandat"
+   },
+   {
+    "t": 235.16,
+    "titre": "Quatrième chapitre : agir de manière responsable"
+   },
+   {
+    "t": 287.67,
+    "titre": "Cinquième chapitre : tenir compte du contexte"
+   },
+   {
+    "t": 331.06,
+    "titre": "Le fil rouge"
+   },
+   {
+    "t": 354.54,
+    "titre": "Mise en situation"
+   }
+  ],
+  "hash": "99ed701ce865"
+ },
+ {
+  "id": "cours-b",
+  "type": "cours",
+  "titre": "Cours B — Collaborer dans un milieu interconnecté",
+  "resume": "Équipe, interfaces, discussion économique, projet et changement : les cinq compétences du domaine B et leur logique commune.",
+  "ordre": 102,
+  "dco": "b",
+  "tp": "tp1",
+  "fichier": "audio/cours-b.mp3",
+  "duree": 392,
+  "taille": 1961807,
+  "mots": 1007,
+  "chapitres": [
+   {
+    "t": 31.48,
+    "titre": "L’idée centrale : le travail circule"
+   },
+   {
+    "t": 72.0,
+    "titre": "Le travail en équipe"
+   },
+   {
+    "t": 122.96,
+    "titre": "Les interfaces"
+   },
+   {
+    "t": 175.9,
+    "titre": "Les discussions économiques"
+   },
+   {
+    "t": 226.55,
+    "titre": "Le projet"
+   },
+   {
+    "t": 271.09,
+    "titre": "Le changement"
+   },
+   {
+    "t": 315.71,
+    "titre": "Mise en situation"
+   }
+  ],
+  "hash": "9d265522241d"
+ },
+ {
+  "id": "cours-c",
+  "type": "cours",
+  "titre": "Cours C — Coordonner les processus de l’entreprise",
+  "resume": "Planifier, soutenir, documenter, communiquer et contrôler : le domaine C, celui des documents que l’on te remettra à la deuxième tâche partielle.",
+  "ordre": 103,
+  "dco": "c",
+  "tp": "tp2",
+  "fichier": "audio/cours-c.mp3",
+  "duree": 406,
+  "taille": 2029849,
+  "mots": 1088,
+  "chapitres": [
+   {
+    "t": 30.45,
+    "titre": "Qu’est-ce qu’un processus"
+   },
+   {
+    "t": 63.05,
+    "titre": "Planifier et prioriser"
+   },
+   {
+    "t": 109.34,
+    "titre": "Les processus de soutien"
+   },
+   {
+    "t": 164.11,
+    "titre": "Documenter les processus"
+   },
+   {
+    "t": 228.83,
+    "titre": "Marketing et communication"
+   },
+   {
+    "t": 286.66,
+    "titre": "Les opérations financières"
+   },
+   {
+    "t": 334.57,
+    "titre": "Mise en situation"
+   }
+  ],
+  "hash": "e62e81e4bded"
+ },
+ {
+  "id": "cours-d",
+  "type": "cours",
+  "titre": "Cours D — Gérer la relation avec les clients et les fournisseurs",
+  "resume": "De l’accueil à la fidélisation : analyser le besoin, conseiller, traiter une réclamation, négocier et entretenir la relation.",
+  "ordre": 104,
+  "dco": "d",
+  "tp": "tp3",
+  "fichier": "audio/cours-d.mp3",
+  "duree": 384,
+  "taille": 1923062,
+  "mots": 1055,
+  "chapitres": [
+   {
+    "t": 40.63,
+    "titre": "Comprendre le besoin"
+   },
+   {
+    "t": 105.13,
+    "titre": "Informer et conseiller"
+   },
+   {
+    "t": 173.28,
+    "titre": "Vendre et négocier"
+   },
+   {
+    "t": 247.07,
+    "titre": "Entretenir la relation"
+   },
+   {
+    "t": 288.01,
+    "titre": "Les trois critères de la tâche 3"
+   },
+   {
+    "t": 318.65,
+    "titre": "Mise en situation"
+   }
+  ],
+  "hash": "771b2e7c62ae"
+ },
+ {
+  "id": "cours-e",
+  "type": "cours",
+  "titre": "Cours E — Utiliser les technologies numériques",
+  "resume": "Applications, recherche d’information, données et contenus multimédias : le domaine E vu du côté de l’organisation, pas de la technique.",
+  "ordre": 105,
+  "dco": "e",
+  "tp": "tp4",
+  "fichier": "audio/cours-e.mp3",
+  "duree": 398,
+  "taille": 1993004,
+  "mots": 1035,
+  "chapitres": [
+   {
+    "t": 38.05,
+    "titre": "Utiliser les applications"
+   },
+   {
+    "t": 126.67,
+    "titre": "Rechercher et évaluer l’information"
+   },
+   {
+    "t": 188.71,
+    "titre": "Évaluer et préparer des données"
+   },
+   {
+    "t": 248.68,
+    "titre": "Préparer des contenus multimédias"
+   },
+   {
+    "t": 306.94,
+    "titre": "Les deux domaines spécifiques de la tâche 4"
+   },
+   {
+    "t": 330.65,
+    "titre": "Mise en situation"
+   }
+  ],
+  "hash": "ec6dde0dc726"
+ },
+ {
+  "id": "comp-a1",
+  "type": "competence",
+  "titre": "a1 — Faire son bilan et se fixer des objectifs",
+  "resume": "Passer d’une impression à un fait, puis d’un fait à un objectif que l’on peut vérifier.",
+  "ordre": 201,
+  "dco": "a",
+  "comp": "a1",
+  "tp": "tp1",
+  "fichier": "audio/comp-a1.mp3",
+  "duree": 252,
+  "taille": 1261003,
+  "mots": 654,
+  "chapitres": [
+   {
+    "t": 12.52,
+    "titre": "De quoi parle-t-on"
+   },
+   {
+    "t": 52.5,
+    "titre": "La méthode en trois temps"
+   },
+   {
+    "t": 130.15,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 168.86,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 197.82,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 237.57,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "b8c6f52f1081"
+ },
+ {
+  "id": "comp-a2",
+  "type": "competence",
+  "titre": "a2 — Construire et utiliser son réseau professionnel",
+  "resume": "Savoir qui sait, entretenir ses contacts avant d’en avoir besoin, et demander de l’aide de façon professionnelle.",
+  "ordre": 202,
+  "dco": "a",
+  "comp": "a2",
+  "tp": "tp1",
+  "fichier": "audio/comp-a2.mp3",
+  "duree": 239,
+  "taille": 1193810,
+  "mots": 640,
+  "chapitres": [
+   {
+    "t": 11.82,
+    "titre": "De quoi parle-t-on"
+   },
+   {
+    "t": 51.45,
+    "titre": "Les trois règles d’un réseau vivant"
+   },
+   {
+    "t": 103.02,
+    "titre": "Les réseaux numériques"
+   },
+   {
+    "t": 122.92,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 159.38,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 188.86,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 223.36,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "bf04782a4296"
+ },
+ {
+  "id": "comp-a3",
+  "type": "competence",
+  "titre": "a3 — Clarifier et exécuter un mandat",
+  "resume": "Les cinq questions à poser avant de commencer, la planification, les points de contrôle et le compte rendu.",
+  "ordre": 203,
+  "dco": "a",
+  "comp": "a3",
+  "tp": "tp1",
+  "fichier": "audio/comp-a3.mp3",
+  "duree": 258,
+  "taille": 1289074,
+  "mots": 675,
+  "chapitres": [
+   {
+    "t": 15.59,
+    "titre": "De quoi parle-t-on"
+   },
+   {
+    "t": 38.34,
+    "titre": "Clarifier : les cinq questions"
+   },
+   {
+    "t": 87.04,
+    "titre": "Planifier"
+   },
+   {
+    "t": 106.44,
+    "titre": "Réaliser et informer"
+   },
+   {
+    "t": 140.34,
+    "titre": "Rendre compte"
+   },
+   {
+    "t": 153.23,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 194.84,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 216.48,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 246.03,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "816c01577077"
+ },
+ {
+  "id": "comp-a4",
+  "type": "competence",
+  "titre": "a4 — Agir de manière responsable",
+  "resume": "Rôle professionnel, confidentialité, loyauté et usage mesuré des ressources : penser aux conséquences avant d’agir.",
+  "ordre": 204,
+  "dco": "a",
+  "comp": "a4",
+  "tp": "tp1",
+  "fichier": "audio/comp-a4.mp3",
+  "duree": 256,
+  "taille": 1279470,
+  "mots": 670,
+  "chapitres": [
+   {
+    "t": 10.86,
+    "titre": "De quoi parle-t-on"
+   },
+   {
+    "t": 38.83,
+    "titre": "Ton rôle"
+   },
+   {
+    "t": 74.38,
+    "titre": "Les informations"
+   },
+   {
+    "t": 121.7,
+    "titre": "Les ressources"
+   },
+   {
+    "t": 147.13,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 185.13,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 207.49,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 243.88,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "61c35b7cdf5e"
+ },
+ {
+  "id": "comp-a5",
+  "type": "competence",
+  "titre": "a5 — Tenir compte du contexte politique et culturel",
+  "resume": "Relier l’actualité à son travail et adapter sa communication à des interlocuteurs aux habitudes différentes.",
+  "ordre": 205,
+  "dco": "a",
+  "comp": "a5",
+  "tp": "tp1",
+  "fichier": "audio/comp-a5.mp3",
+  "duree": 250,
+  "taille": 1249608,
+  "mots": 653,
+  "chapitres": [
+   {
+    "t": 16.26,
+    "titre": "Le contexte politique"
+   },
+   {
+    "t": 75.67,
+    "titre": "Le contexte culturel"
+   },
+   {
+    "t": 139.13,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 180.9,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 205.36,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 237.08,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "b3f4a49ad460"
+ },
+ {
+  "id": "comp-b1",
+  "type": "competence",
+  "titre": "b1 — Collaborer et communiquer en équipe",
+  "resume": "Rôles, règles et retours : ce qui fait fonctionner une équipe, et comment aborder un désaccord sans abîmer la relation.",
+  "ordre": 206,
+  "dco": "b",
+  "comp": "b1",
+  "tp": "tp1",
+  "fichier": "audio/comp-b1.mp3",
+  "duree": 272,
+  "taille": 1360838,
+  "mots": 738,
+  "chapitres": [
+   {
+    "t": 19.59,
+    "titre": "Ce qui fait fonctionner une équipe"
+   },
+   {
+    "t": 58.88,
+    "titre": "Communiquer clairement"
+   },
+   {
+    "t": 95.67,
+    "titre": "Faire et recevoir un retour"
+   },
+   {
+    "t": 136.68,
+    "titre": "Gérer un désaccord"
+   },
+   {
+    "t": 164.84,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 206.98,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 222.23,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 260.07,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "0db3913dae4a"
+ },
+ {
+  "id": "comp-b2",
+  "type": "competence",
+  "titre": "b2 — Coordonner les interfaces",
+  "resume": "La compétence clé de la première tâche partielle : repérer où le travail change de mains et sécuriser le passage.",
+  "ordre": 207,
+  "dco": "b",
+  "comp": "b2",
+  "tp": "tp1",
+  "fichier": "audio/comp-b2.mp3",
+  "duree": 286,
+  "taille": 1429587,
+  "mots": 751,
+  "chapitres": [
+   {
+    "t": 16.9,
+    "titre": "Qu’est-ce qu’une interface"
+   },
+   {
+    "t": 54.69,
+    "titre": "Les symptômes"
+   },
+   {
+    "t": 90.84,
+    "titre": "Les quatre questions"
+   },
+   {
+    "t": 116.92,
+    "titre": "Les remèdes"
+   },
+   {
+    "t": 157.82,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 206.49,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 238.33,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 274.32,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "2d73eaf994e4"
+ },
+ {
+  "id": "comp-b3",
+  "type": "competence",
+  "titre": "b3 — Participer aux discussions économiques",
+  "resume": "Comprendre la logique économique d’une décision et l’expliquer avec une structure simple : affirmation, justification, exemple.",
+  "ordre": 208,
+  "dco": "b",
+  "comp": "b3",
+  "tp": "tp1",
+  "fichier": "audio/comp-b3.mp3",
+  "duree": 276,
+  "taille": 1382081,
+  "mots": 709,
+  "chapitres": [
+   {
+    "t": 13.55,
+    "titre": "Pourquoi c’est utile"
+   },
+   {
+    "t": 35.77,
+    "titre": "Trois notions suffisent"
+   },
+   {
+    "t": 113.41,
+    "titre": "Comment argumenter"
+   },
+   {
+    "t": 163.83,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 205.45,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 226.24,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 262.79,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "6ea4289b04ee"
+ },
+ {
+  "id": "comp-b4",
+  "type": "competence",
+  "titre": "b4 — Conduire un projet partiel",
+  "resume": "Objectif, étapes, responsables, délais, risques : les éléments d’un plan de projet et les défauts à repérer.",
+  "ordre": 209,
+  "dco": "b",
+  "comp": "b4",
+  "tp": "tp1",
+  "fichier": "audio/comp-b4.mp3",
+  "duree": 274,
+  "taille": 1371628,
+  "mots": 726,
+  "chapitres": [
+   {
+    "t": 21.81,
+    "titre": "Qu’est-ce qu’un projet"
+   },
+   {
+    "t": 60.49,
+    "titre": "Les cinq phases"
+   },
+   {
+    "t": 118.51,
+    "titre": "Informer"
+   },
+   {
+    "t": 146.82,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 192.76,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 214.26,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 261.75,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "07496847162a"
+ },
+ {
+  "id": "comp-b5",
+  "type": "competence",
+  "titre": "b5 — Accompagner un changement",
+  "resume": "Comprendre les résistances et aider une équipe à adopter une nouveauté : expliquer, impliquer, former, soutenir.",
+  "ordre": 210,
+  "dco": "b",
+  "comp": "b5",
+  "tp": "tp1",
+  "fichier": "audio/comp-b5.mp3",
+  "duree": 284,
+  "taille": 1419747,
+  "mots": 741,
+  "chapitres": [
+   {
+    "t": 20.07,
+    "titre": "Comment les gens vivent un changement"
+   },
+   {
+    "t": 57.76,
+    "titre": "D’où vient la résistance"
+   },
+   {
+    "t": 85.13,
+    "titre": "Les quatre verbes"
+   },
+   {
+    "t": 135.49,
+    "titre": "Ta position personnelle"
+   },
+   {
+    "t": 154.12,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 199.06,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 223.91,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 270.61,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "8869970af2c9"
+ },
+ {
+  "id": "comp-c1",
+  "type": "competence",
+  "titre": "c1 — Planifier et fixer des priorités",
+  "resume": "Trier l’important et l’urgent, construire un plan de travail réaliste et repérer les défauts d’un plan qu’on te remet.",
+  "ordre": 211,
+  "dco": "c",
+  "comp": "c1",
+  "tp": "tp2",
+  "fichier": "audio/comp-c1.mp3",
+  "duree": 282,
+  "taille": 1412075,
+  "mots": 771,
+  "chapitres": [
+   {
+    "t": 15.65,
+    "titre": "Trier : important ou urgent"
+   },
+   {
+    "t": 67.0,
+    "titre": "Construire un plan"
+   },
+   {
+    "t": 97.43,
+    "titre": "Coordonner les ressources"
+   },
+   {
+    "t": 132.61,
+    "titre": "Optimiser"
+   },
+   {
+    "t": 155.08,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 207.16,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 230.7,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 269.5,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "ae846c21464b"
+ },
+ {
+  "id": "comp-c2",
+  "type": "competence",
+  "titre": "c2 — Mettre en œuvre les processus de soutien",
+  "resume": "Séances, procès-verbaux, accueil d’un nouveau collègue, déplacements : organiser ce qui permet aux autres de travailler.",
+  "ordre": 212,
+  "dco": "c",
+  "comp": "c2",
+  "tp": "tp2",
+  "fichier": "audio/comp-c2.mp3",
+  "duree": 292,
+  "taille": 1461403,
+  "mots": 777,
+  "chapitres": [
+   {
+    "t": 28.9,
+    "titre": "Organiser une séance"
+   },
+   {
+    "t": 65.26,
+    "titre": "Rédiger un procès-verbal"
+   },
+   {
+    "t": 114.38,
+    "titre": "Accueillir un nouveau collègue"
+   },
+   {
+    "t": 158.5,
+    "titre": "Les déplacements et les achats"
+   },
+   {
+    "t": 184.84,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 218.76,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 234.14,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 277.82,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "cc56dfc0c90a"
+ },
+ {
+  "id": "comp-c3",
+  "type": "competence",
+  "titre": "c3 — Documenter et améliorer un processus",
+  "resume": "Décrire un processus pour qu’un collègue puisse le reprendre, repérer ses défauts et l’améliorer par petits pas.",
+  "ordre": 213,
+  "dco": "c",
+  "comp": "c3",
+  "tp": "tp2",
+  "fichier": "audio/comp-c3.mp3",
+  "duree": 285,
+  "taille": 1426959,
+  "mots": 758,
+  "chapitres": [
+   {
+    "t": 17.18,
+    "titre": "Pourquoi documenter"
+   },
+   {
+    "t": 38.6,
+    "titre": "Les éléments d’une description"
+   },
+   {
+    "t": 88.62,
+    "titre": "Les défauts à repérer"
+   },
+   {
+    "t": 119.37,
+    "titre": "Améliorer par petits pas"
+   },
+   {
+    "t": 163.42,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 214.53,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 236.49,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 272.67,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "3984d438ca1c"
+ },
+ {
+  "id": "comp-c4",
+  "type": "competence",
+  "titre": "c4 — Réaliser des activités de marketing et de communication",
+  "resume": "Partir du destinataire, construire un message clair et contrôler une invitation, une lettre d’information ou un questionnaire.",
+  "ordre": 214,
+  "dco": "c",
+  "comp": "c4",
+  "tp": "tp2",
+  "fichier": "audio/comp-c4.mp3",
+  "duree": 292,
+  "taille": 1462739,
+  "mots": 757,
+  "chapitres": [
+   {
+    "t": 22.03,
+    "titre": "Quatre leviers"
+   },
+   {
+    "t": 51.6,
+    "titre": "Partir du destinataire"
+   },
+   {
+    "t": 81.98,
+    "titre": "Construire le message"
+   },
+   {
+    "t": 118.2,
+    "titre": "Les contrôles indispensables"
+   },
+   {
+    "t": 148.86,
+    "titre": "Mesurer"
+   },
+   {
+    "t": 164.24,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 204.74,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 225.78,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 279.42,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "a97ae2db7049"
+ },
+ {
+  "id": "comp-c5",
+  "type": "competence",
+  "titre": "c5 — Suivre et contrôler des opérations financières",
+  "resume": "Contrôler une facture avant paiement, suivre les débiteurs, relancer avec tact et refaire les calculs.",
+  "ordre": 215,
+  "dco": "c",
+  "comp": "c5",
+  "tp": "tp2",
+  "fichier": "audio/comp-c5.mp3",
+  "duree": 305,
+  "taille": 1526451,
+  "mots": 829,
+  "chapitres": [
+   {
+    "t": 18.18,
+    "titre": "Contrôler une facture reçue"
+   },
+   {
+    "t": 85.39,
+    "titre": "Les calculs à maîtriser"
+   },
+   {
+    "t": 127.05,
+    "titre": "Suivre les débiteurs"
+   },
+   {
+    "t": 188.49,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 228.42,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 247.44,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 289.81,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "8989af8ac5f1"
+ },
+ {
+  "id": "comp-d1",
+  "type": "competence",
+  "titre": "d1 — Accueillir et comprendre le besoin",
+  "resume": "La différence entre la demande et le besoin, les trois outils de l’écoute et un accueil qui met en confiance.",
+  "ordre": 216,
+  "dco": "d",
+  "comp": "d1",
+  "tp": "tp3",
+  "fichier": "audio/comp-d1.mp3",
+  "duree": 280,
+  "taille": 1402356,
+  "mots": 739,
+  "chapitres": [
+   {
+    "t": 11.71,
+    "titre": "La demande et le besoin"
+   },
+   {
+    "t": 58.25,
+    "titre": "Trois outils"
+   },
+   {
+    "t": 123.46,
+    "titre": "L’accueil"
+   },
+   {
+    "t": 155.08,
+    "titre": "Les fournisseurs aussi"
+   },
+   {
+    "t": 178.34,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 219.26,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 237.56,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 268.6,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "2a9a1ea74e29"
+ },
+ {
+  "id": "comp-d2",
+  "type": "competence",
+  "titre": "d2 — Informer, conseiller et traiter une réclamation",
+  "resume": "Conseiller honnêtement, annoncer une mauvaise nouvelle, et transformer une réclamation en preuve de sérieux.",
+  "ordre": 217,
+  "dco": "d",
+  "comp": "d2",
+  "tp": "tp3",
+  "fichier": "audio/comp-d2.mp3",
+  "duree": 320,
+  "taille": 1599290,
+  "mots": 858,
+  "chapitres": [
+   {
+    "t": 16.95,
+    "titre": "Structurer un entretien"
+   },
+   {
+    "t": 44.73,
+    "titre": "Conseiller honnêtement"
+   },
+   {
+    "t": 84.66,
+    "titre": "Annoncer une mauvaise nouvelle"
+   },
+   {
+    "t": 118.12,
+    "titre": "Traiter une réclamation"
+   },
+   {
+    "t": 196.77,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 251.44,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 269.28,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 308.62,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "c2f81903deaf"
+ },
+ {
+  "id": "comp-d3",
+  "type": "competence",
+  "titre": "d3 — Vendre et négocier",
+  "resume": "Passer de la caractéristique à l’avantage, accueillir une objection et négocier avec une contrepartie, dans les limites de sa compétence.",
+  "ordre": 218,
+  "dco": "d",
+  "comp": "d3",
+  "tp": "tp3",
+  "fichier": "audio/comp-d3.mp3",
+  "duree": 324,
+  "taille": 1622181,
+  "mots": 849,
+  "chapitres": [
+   {
+    "t": 16.39,
+    "titre": "Vendre, c’est relier"
+   },
+   {
+    "t": 58.4,
+    "titre": "Les étapes d’un entretien de vente"
+   },
+   {
+    "t": 94.2,
+    "titre": "Accueillir une objection"
+   },
+   {
+    "t": 134.06,
+    "titre": "Négocier"
+   },
+   {
+    "t": 194.0,
+    "titre": "Ta marge de décision"
+   },
+   {
+    "t": 213.93,
+    "titre": "Avec un fournisseur"
+   },
+   {
+    "t": 237.97,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 276.1,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 288.66,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 313.18,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "b053ab0575c0"
+ },
+ {
+  "id": "comp-d4",
+  "type": "competence",
+  "titre": "d4 — Entretenir la relation dans la durée",
+  "resume": "Fiabilité, mémoire et attention : ce qui fidélise un client ou un fournisseur, et ce qui répare une relation abîmée.",
+  "ordre": 219,
+  "dco": "d",
+  "comp": "d4",
+  "tp": "tp3",
+  "fichier": "audio/comp-d4.mp3",
+  "duree": 290,
+  "taille": 1449399,
+  "mots": 759,
+  "chapitres": [
+   {
+    "t": 14.14,
+    "titre": "Pourquoi la fidélité compte"
+   },
+   {
+    "t": 38.11,
+    "titre": "Les trois piliers"
+   },
+   {
+    "t": 107.05,
+    "titre": "Mesurer la satisfaction"
+   },
+   {
+    "t": 126.0,
+    "titre": "Réparer une relation"
+   },
+   {
+    "t": 149.13,
+    "titre": "Les fournisseurs"
+   },
+   {
+    "t": 174.4,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 215.72,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 236.25,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 277.7,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "f7370e4c2116"
+ },
+ {
+  "id": "comp-e1",
+  "type": "competence",
+  "titre": "e1 — Utiliser les applications et protéger les données",
+  "resume": "Choisir le bon outil, fixer des règles communes, appliquer les réflexes de sécurité et introduire un outil dans une équipe.",
+  "ordre": 220,
+  "dco": "e",
+  "comp": "e1",
+  "tp": "tp4",
+  "fichier": "audio/comp-e1.mp3",
+  "duree": 311,
+  "taille": 1556933,
+  "mots": 802,
+  "chapitres": [
+   {
+    "t": 15.67,
+    "titre": "Le bon outil pour le bon usage"
+   },
+   {
+    "t": 71.67,
+    "titre": "Des règles communes"
+   },
+   {
+    "t": 105.36,
+    "titre": "Les réflexes de sécurité"
+   },
+   {
+    "t": 161.16,
+    "titre": "La protection des données"
+   },
+   {
+    "t": 195.34,
+    "titre": "Introduire un outil dans une équipe"
+   },
+   {
+    "t": 226.54,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 266.72,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 278.37,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 298.52,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "4a0cf47ce75b"
+ },
+ {
+  "id": "comp-e2",
+  "type": "competence",
+  "titre": "e2 — Rechercher et évaluer l’information",
+  "resume": "Clarifier la question, chercher efficacement, juger la fiabilité d’une source et restituer un résultat utilisable.",
+  "ordre": 221,
+  "dco": "e",
+  "comp": "e2",
+  "tp": "tp4",
+  "fichier": "audio/comp-e2.mp3",
+  "duree": 307,
+  "taille": 1534120,
+  "mots": 800,
+  "chapitres": [
+   {
+    "t": 19.82,
+    "titre": "Étape un : clarifier la question"
+   },
+   {
+    "t": 46.76,
+    "titre": "Étape deux : chercher"
+   },
+   {
+    "t": 89.96,
+    "titre": "Étape trois : évaluer"
+   },
+   {
+    "t": 134.95,
+    "titre": "Les outils d’intelligence artificielle"
+   },
+   {
+    "t": 162.35,
+    "titre": "Étape quatre : restituer"
+   },
+   {
+    "t": 193.42,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 240.38,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 254.07,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 294.94,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "de96eb95d9cc"
+ },
+ {
+  "id": "comp-e3",
+  "type": "competence",
+  "titre": "e3 — Analyser et présenter des données",
+  "resume": "Poser une question aux chiffres, nettoyer les données, choisir le bon graphique et interpréter sans se tromper.",
+  "ordre": 222,
+  "dco": "e",
+  "comp": "e3",
+  "tp": "tp4",
+  "fichier": "audio/comp-e3.mp3",
+  "duree": 321,
+  "taille": 1604557,
+  "mots": 825,
+  "chapitres": [
+   {
+    "t": 15.3,
+    "titre": "La démarche en cinq étapes"
+   },
+   {
+    "t": 93.14,
+    "titre": "Les pièges de l’interprétation"
+   },
+   {
+    "t": 160.96,
+    "titre": "Choisir le graphique"
+   },
+   {
+    "t": 194.82,
+    "titre": "Le message"
+   },
+   {
+    "t": 221.17,
+    "titre": "Protéger les personnes"
+   },
+   {
+    "t": 235.98,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 271.06,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 281.27,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 309.43,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "71c055b95d3e"
+ },
+ {
+  "id": "comp-e4",
+  "type": "competence",
+  "titre": "e4 — Préparer des contenus multimédias",
+  "resume": "Du but à la mise à jour : concevoir une présentation, une page ou une courte vidéo qui sert son public et respecte le droit.",
+  "ordre": 223,
+  "dco": "e",
+  "comp": "e4",
+  "tp": "tp4",
+  "fichier": "audio/comp-e4.mp3",
+  "duree": 321,
+  "taille": 1607437,
+  "mots": 833,
+  "chapitres": [
+   {
+    "t": 19.14,
+    "titre": "La démarche en sept étapes"
+   },
+   {
+    "t": 85.7,
+    "titre": "Les règles de forme"
+   },
+   {
+    "t": 128.96,
+    "titre": "L’accessibilité"
+   },
+   {
+    "t": 148.09,
+    "titre": "L’identité de l’entreprise"
+   },
+   {
+    "t": 164.68,
+    "titre": "Le droit"
+   },
+   {
+    "t": 194.79,
+    "titre": "Les rôles"
+   },
+   {
+    "t": 212.28,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 258.59,
+    "titre": "L’erreur fréquente"
+   },
+   {
+    "t": 270.45,
+    "titre": "À l’examen"
+   },
+   {
+    "t": 308.96,
+    "titre": "Question pour toi"
+   }
+  ],
+  "hash": "8f57babc7911"
+ },
+ {
+  "id": "tp-1",
+  "type": "tp",
+  "titre": "TP1 — Le mini case des domaines A et B",
+  "resume": "Déroulement officiel, critères, stratégie minute par minute et exemple commenté d’une situation d’interface où les rôles sont flous.",
+  "ordre": 301,
+  "tp": "tp1",
+  "fichier": "audio/tp-1.mp3",
+  "duree": 406,
+  "taille": 2029355,
+  "mots": 1074,
+  "chapitres": [
+   {
+    "t": 21.35,
+    "titre": "Ce que dit la directive"
+   },
+   {
+    "t": 91.43,
+    "titre": "Les trois critères"
+   },
+   {
+    "t": 147.7,
+    "titre": "Tes trois minutes d’analyse"
+   },
+   {
+    "t": 210.85,
+    "titre": "Tes quatre minutes de présentation"
+   },
+   {
+    "t": 257.04,
+    "titre": "Un exemple complet"
+   },
+   {
+    "t": 341.84,
+    "titre": "Les trois dernières minutes"
+   },
+   {
+    "t": 378.86,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "65c545c8047a"
+ },
+ {
+  "id": "tp-2",
+  "type": "tp",
+  "titre": "TP2 — Analyser un document du domaine C",
+  "resume": "La grille en six angles pour repérer les incohérences d’un document en trois minutes, et la manière de présenter des améliorations qui rapportent des points.",
+  "ordre": 302,
+  "tp": "tp2",
+  "fichier": "audio/tp-2.mp3",
+  "duree": 384,
+  "taille": 1919196,
+  "mots": 968,
+  "chapitres": [
+   {
+    "t": 17.36,
+    "titre": "Ce que dit la directive"
+   },
+   {
+    "t": 68.51,
+    "titre": "Les critères"
+   },
+   {
+    "t": 104.93,
+    "titre": "La grille en six angles"
+   },
+   {
+    "t": 187.76,
+    "titre": "Comment présenter"
+   },
+   {
+    "t": 220.51,
+    "titre": "Un exemple complet"
+   },
+   {
+    "t": 333.4,
+    "titre": "Les trois dernières minutes"
+   },
+   {
+    "t": 360.08,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "07371726e6c1"
+ },
+ {
+  "id": "tp-3",
+  "type": "tp",
+  "titre": "TP3 — La simulation pratique avec un client",
+  "resume": "Expliquer sa démarche étape par étape face à la demande d’un client, la justifier, et ne jamais oublier le suivi.",
+  "ordre": 303,
+  "tp": "tp3",
+  "fichier": "audio/tp-3.mp3",
+  "duree": 359,
+  "taille": 1797760,
+  "mots": 969,
+  "chapitres": [
+   {
+    "t": 14.83,
+    "titre": "Ce que dit la directive"
+   },
+   {
+    "t": 56.93,
+    "titre": "Les critères"
+   },
+   {
+    "t": 95.55,
+    "titre": "La trame d’une démarche complète"
+   },
+   {
+    "t": 174.63,
+    "titre": "Séparer la relation et le fond"
+   },
+   {
+    "t": 211.24,
+    "titre": "Un exemple complet"
+   },
+   {
+    "t": 307.67,
+    "titre": "Les trois dernières minutes"
+   },
+   {
+    "t": 334.99,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "708761c03874"
+ },
+ {
+  "id": "tp-4",
+  "type": "tp",
+  "titre": "TP4 — La simulation pratique du domaine numérique",
+  "resume": "Les deux domaines spécifiques, développement de contenu et infrastructure technologique, avec une trame de réponse pour chacun.",
+  "ordre": 304,
+  "tp": "tp4",
+  "fichier": "audio/tp-4.mp3",
+  "duree": 347,
+  "taille": 1735127,
+  "mots": 891,
+  "chapitres": [
+   {
+    "t": 16.94,
+    "titre": "Ce que dit la directive"
+   },
+   {
+    "t": 60.98,
+    "titre": "Les critères"
+   },
+   {
+    "t": 100.54,
+    "titre": "Variante un : le développement de contenu"
+   },
+   {
+    "t": 211.86,
+    "titre": "Variante deux : l’infrastructure technologique"
+   },
+   {
+    "t": 299.19,
+    "titre": "Les trois dernières minutes"
+   },
+   {
+    "t": 324.03,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "fd5842adf21f"
+ },
+ {
+  "id": "tp-5",
+  "type": "tp",
+  "titre": "TP5 — L’entretien de réflexion",
+  "resume": "Choisir deux compétences, décrire une situation pour chacune, l’analyser et réagir à un scénario alternatif. La seule tâche que tu peux préparer entièrement à l’avance.",
+  "ordre": 305,
+  "tp": "tp5",
+  "fichier": "audio/tp-5.mp3",
+  "duree": 384,
+  "taille": 1919550,
+  "mots": 1009,
+  "chapitres": [
+   {
+    "t": 22.54,
+    "titre": "Ce que dit la directive"
+   },
+   {
+    "t": 98.07,
+    "titre": "Les critères"
+   },
+   {
+    "t": 146.72,
+    "titre": "Le calcul du temps"
+   },
+   {
+    "t": 180.76,
+    "titre": "Comment choisir tes deux compétences"
+   },
+   {
+    "t": 228.2,
+    "titre": "La structure d’une situation"
+   },
+   {
+    "t": 263.3,
+    "titre": "Un exemple"
+   },
+   {
+    "t": 322.03,
+    "titre": "Le scénario alternatif"
+   },
+   {
+    "t": 344.12,
+    "titre": "Les erreurs à éviter"
+   },
+   {
+    "t": 362.02,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "e1646d71928e"
+ },
+ {
+  "id": "sim-tp1",
+  "type": "simulation",
+  "titre": "Simulation TP1 — Les demandes qui se perdent",
+  "resume": "Un mini case d’entraînement sur une interface floue, avec temps d’analyse, questions des experts et réponses modèles.",
+  "ordre": 401,
+  "tp": "tp1",
+  "fichier": "audio/sim-tp1.mp3",
+  "duree": 518,
+  "taille": 2589161,
+  "mots": 860,
+  "chapitres": [
+   {
+    "t": 35.11,
+    "titre": "La situation"
+   },
+   {
+    "t": 190.68,
+    "titre": "Ta présentation"
+   },
+   {
+    "t": 212.21,
+    "titre": "Réponse modèle"
+   },
+   {
+    "t": 306.59,
+    "titre": "Questions des experts"
+   },
+   {
+    "t": 496.72,
+    "titre": "Bilan"
+   }
+  ],
+  "hash": "422da680e2a3"
+ },
+ {
+  "id": "sim-tp2",
+  "type": "simulation",
+  "titre": "Simulation TP2 — Le plan de projet à relire",
+  "resume": "Un document d’entraînement lu à voix haute, à analyser sur le fond et sur la forme, puis les questions des experts.",
+  "ordre": 402,
+  "tp": "tp2",
+  "fichier": "audio/sim-tp2.mp3",
+  "duree": 532,
+  "taille": 2660681,
+  "mots": 888,
+  "chapitres": [
+   {
+    "t": 16.14,
+    "titre": "Le contexte"
+   },
+   {
+    "t": 39.41,
+    "titre": "Le document"
+   },
+   {
+    "t": 195.05,
+    "titre": "Ta présentation"
+   },
+   {
+    "t": 211.5,
+    "titre": "Réponse modèle"
+   },
+   {
+    "t": 328.13,
+    "titre": "Questions des experts"
+   },
+   {
+    "t": 515.22,
+    "titre": "Bilan"
+   }
+  ],
+  "hash": "2457a2fbff92"
+ },
+ {
+  "id": "sim-tp3",
+  "type": "simulation",
+  "titre": "Simulation TP3 — La cliente et les rappels injustifiés",
+  "resume": "Une demande de cliente à traiter étape par étape, avec les questions des experts et des réponses modèles.",
+  "ordre": 403,
+  "tp": "tp3",
+  "fichier": "audio/sim-tp3.mp3",
+  "duree": 516,
+  "taille": 2581732,
+  "mots": 941,
+  "chapitres": [
+   {
+    "t": 16.3,
+    "titre": "La situation"
+   },
+   {
+    "t": 166.38,
+    "titre": "Ta démarche"
+   },
+   {
+    "t": 184.66,
+    "titre": "Réponse modèle"
+   },
+   {
+    "t": 307.68,
+    "titre": "Questions des experts"
+   },
+   {
+    "t": 499.74,
+    "titre": "Bilan"
+   }
+  ],
+  "hash": "f710e3e9ec91"
+ },
+ {
+  "id": "sim-tp4",
+  "type": "simulation",
+  "titre": "Simulation TP4 — Deux cas, un par domaine spécifique",
+  "resume": "Un cas d’infrastructure technologique et un cas de développement de contenu, avec questions des experts et réponses modèles.",
+  "ordre": 404,
+  "tp": "tp4",
+  "fichier": "audio/sim-tp4.mp3",
+  "duree": 589,
+  "taille": 2945570,
+  "mots": 931,
+  "chapitres": [
+   {
+    "t": 17.73,
+    "titre": "Premier cas : infrastructure technologique"
+   },
+   {
+    "t": 164.88,
+    "titre": "Réponse modèle du premier cas"
+   },
+   {
+    "t": 258.21,
+    "titre": "Questions sur le premier cas"
+   },
+   {
+    "t": 355.72,
+    "titre": "Second cas : développement de contenu"
+   },
+   {
+    "t": 451.46,
+    "titre": "Réponse modèle du second cas"
+   },
+   {
+    "t": 527.46,
+    "titre": "Question sur le second cas"
+   },
+   {
+    "t": 574.21,
+    "titre": "Bilan"
+   }
+  ],
+  "hash": "0e53134f7535"
+ },
+ {
+  "id": "sim-tp5",
+  "type": "simulation",
+  "titre": "Simulation TP5 — Ton entretien de réflexion",
+  "resume": "Les quatre étapes officielles avec des temps de parole chronométrés, pour répéter tes deux situations à voix haute.",
+  "ordre": 405,
+  "tp": "tp5",
+  "fichier": "audio/sim-tp5.mp3",
+  "duree": 774,
+  "taille": 3872081,
+  "mots": 760,
+  "chapitres": [
+   {
+    "t": 45.98,
+    "titre": "Étape un : ton choix"
+   },
+   {
+    "t": 139.98,
+    "titre": "Étape deux : la première situation"
+   },
+   {
+    "t": 227.27,
+    "titre": "Étape trois : l’analyse de la première situation"
+   },
+   {
+    "t": 347.08,
+    "titre": "Étape deux, à nouveau : la seconde situation"
+   },
+   {
+    "t": 417.45,
+    "titre": "Étape trois, à nouveau : l’analyse de la seconde situation"
+   },
+   {
+    "t": 517.38,
+    "titre": "Étape quatre : les scénarios alternatifs"
+   },
+   {
+    "t": 687.26,
+    "titre": "Un exemple de réponse à un scénario"
+   },
+   {
+    "t": 737.0,
+    "titre": "Bilan"
+   }
+  ],
+  "hash": "8c1ac77e2e96"
+ },
+ {
+  "id": "meth-preparation",
+  "type": "methode",
+  "titre": "Méthode — Les quinze minutes de préparation et la gestion du temps",
+  "resume": "Ce qui se passe avant et pendant les cinquante minutes, comment prendre des notes utiles et comment la note est calculée.",
+  "ordre": 501,
+  "fichier": "audio/meth-preparation.mp3",
+  "duree": 296,
+  "taille": 1479665,
+  "mots": 795,
+  "chapitres": [
+   {
+    "t": 21.26,
+    "titre": "Le cadre"
+   },
+   {
+    "t": 71.19,
+    "titre": "Que faire des quinze minutes"
+   },
+   {
+    "t": 146.16,
+    "titre": "Des notes utilisables"
+   },
+   {
+    "t": 163.66,
+    "titre": "Gérer les dix minutes de chaque tâche"
+   },
+   {
+    "t": 203.22,
+    "titre": "Comment les points deviennent une note"
+   },
+   {
+    "t": 267.8,
+    "titre": "Le jour de l’examen"
+   },
+   {
+    "t": 284.1,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "42bdcda67ae2"
+ },
+ {
+  "id": "meth-structurer",
+  "type": "methode",
+  "titre": "Méthode — Structurer une réponse orale",
+  "resume": "Annoncer, dérouler, conclure : quatre structures prêtes à l’emploi et les mots de liaison qui rendent une réponse claire.",
+  "ordre": 502,
+  "fichier": "audio/meth-structurer.mp3",
+  "duree": 305,
+  "taille": 1525357,
+  "mots": 781,
+  "chapitres": [
+   {
+    "t": 13.92,
+    "titre": "Le principe : annoncer, dérouler, conclure"
+   },
+   {
+    "t": 51.99,
+    "titre": "Quatre structures prêtes à l’emploi"
+   },
+   {
+    "t": 114.05,
+    "titre": "Le mot qui rapporte des points : parce que"
+   },
+   {
+    "t": 151.32,
+    "titre": "Les mots de liaison"
+   },
+   {
+    "t": 180.48,
+    "titre": "Être concret"
+   },
+   {
+    "t": 206.33,
+    "titre": "Le registre"
+   },
+   {
+    "t": 232.87,
+    "titre": "Quand tu perds le fil"
+   },
+   {
+    "t": 265.69,
+    "titre": "Terminer nettement"
+   },
+   {
+    "t": 284.59,
+    "titre": "Exercice"
+   }
+  ],
+  "hash": "97f3613af24a"
+ },
+ {
+  "id": "meth-erreurs",
+  "type": "methode",
+  "titre": "Méthode — Dix erreurs à éviter à l’examen",
+  "resume": "Les pièges les plus fréquents, tâche par tâche, et le réflexe qui corrige chacun.",
+  "ordre": 503,
+  "fichier": "audio/meth-erreurs.mp3",
+  "duree": 328,
+  "taille": 1641884,
+  "mots": 866,
+  "chapitres": [
+   {
+    "t": 20.82,
+    "titre": "Erreur un : réciter au lieu de répondre"
+   },
+   {
+    "t": 45.65,
+    "titre": "Erreur deux : un seul problème"
+   },
+   {
+    "t": 66.98,
+    "titre": "Erreur trois : des mesures vagues"
+   },
+   {
+    "t": 80.27,
+    "titre": "Erreur quatre : oublier de justifier"
+   },
+   {
+    "t": 92.21,
+    "titre": "Erreur cinq : ne regarder que la forme du document"
+   },
+   {
+    "t": 121.9,
+    "titre": "Erreur six : critiquer sans corriger"
+   },
+   {
+    "t": 141.74,
+    "titre": "Erreur sept : promettre ce que l’on ne maîtrise pas"
+   },
+   {
+    "t": 167.46,
+    "titre": "Erreur huit : s’arrêter à la solution"
+   },
+   {
+    "t": 188.24,
+    "titre": "Erreur neuf : parler de technique dans la quatrième tâche"
+   },
+   {
+    "t": 210.93,
+    "titre": "Erreur dix : raconter sans analyser dans l’entretien de réflexion"
+   },
+   {
+    "t": 241.05,
+    "titre": "Trois erreurs de comportement"
+   },
+   {
+    "t": 290.05,
+    "titre": "Une erreur de préparation"
+   },
+   {
+    "t": 313.2,
+    "titre": "À retenir"
+   }
+  ],
+  "hash": "0d7c3f00a913"
+ },
+ {
+  "id": "meth-questions",
+  "type": "methode",
+  "titre": "Méthode — Répondre aux questions et aux scénarios alternatifs",
+  "resume": "Reconnaître le type de question, répondre en trois temps et rester solide quand l’expert modifie la situation.",
+  "ordre": 504,
+  "fichier": "audio/meth-questions.mp3",
+  "duree": 316,
+  "taille": 1581421,
+  "mots": 853,
+  "chapitres": [
+   {
+    "t": 18.04,
+    "titre": "Trois types de questions"
+   },
+   {
+    "t": 82.22,
+    "titre": "La réponse en trois temps"
+   },
+   {
+    "t": 121.53,
+    "titre": "Avant de répondre"
+   },
+   {
+    "t": 155.42,
+    "titre": "Quand la question te déstabilise"
+   },
+   {
+    "t": 230.74,
+    "titre": "Les scénarios que tu peux anticiper"
+   },
+   {
+    "t": 268.54,
+    "titre": "L’attitude"
+   },
+   {
+    "t": 296.05,
+    "titre": "Exercice"
+   }
+  ],
+  "hash": "8fcd56757296"
+ },
+ {
+  "id": "meth-revision",
+  "type": "methode",
+  "titre": "Méthode — Réviser efficacement et aborder le jour de l’examen",
+  "resume": "Organiser ses révisions jusqu’à l’examen, utiliser les épisodes audio et gérer le trac le jour venu.",
+  "ordre": 505,
+  "fichier": "audio/meth-revision.mp3",
+  "duree": 307,
+  "taille": 1537262,
+  "mots": 792,
+  "chapitres": [
+   {
+    "t": 16.72,
+    "titre": "Trois principes de mémoire"
+   },
+   {
+    "t": 73.77,
+    "titre": "Un plan en trois phases"
+   },
+   {
+    "t": 143.02,
+    "titre": "Utiliser les épisodes audio"
+   },
+   {
+    "t": 183.33,
+    "titre": "Les dernières semaines"
+   },
+   {
+    "t": 215.4,
+    "titre": "Le trac"
+   },
+   {
+    "t": 262.47,
+    "titre": "Pendant l’examen"
+   },
+   {
+    "t": 285.41,
+    "titre": "Un mot pour finir"
+   }
+  ],
+  "hash": "ea2604955b5e"
+ }
+]
